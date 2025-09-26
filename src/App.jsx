@@ -4,6 +4,7 @@ import { NumeroPar } from './componentes/Numeropar'
 import { Cronometro } from './componentes/Cronometro'
 import { WindowSize } from './componentes/WindowSize'
 import { PokemonList } from './componentes/PokemonList'
+import { ListaUsuarios } from './componentes/ListaUsuarios'
 
 
 function App() {
@@ -35,6 +36,12 @@ function App() {
     <div>
 
       <PokemonList />
+    </div>
+
+
+    <div>
+      
+      <ListaUsuarios />
     </div>
 
     </>
